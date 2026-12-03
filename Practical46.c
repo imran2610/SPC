@@ -1,0 +1,27 @@
+// Find cube of a number using function bookmark_border
+// Write a function cube( int n) to calculate the cube of a number.
+
+//          void cube( int n );
+
+// cube( int n) will receive an integer n (where n >=0) as input and print the cube of n.
+
+// Input Format
+
+// First line contains an integer.
+// Output Format
+
+// Print the cube of the number.
+// Sample Input
+
+// 4
+// Sample Output
+
+// 64
+void cube(int n)
+{
+    int res = n*n*n;
+    printf("%d",res);
+  //if(n>=0){
+   //   printf("%d",n*n*n);
+ // }
+}
